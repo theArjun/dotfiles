@@ -120,11 +120,7 @@ alias dstop='docker stop $(docker ps -q)'
 alias ytmp="yt-dlp --extract-audio --audio-format mp3"
 alias ytpl='yt-dlp --ignore-errors --format bestaudio --extract-audio --embed-metadata --embed-thumbnail --add-metadata --audio-format mp3 --audio-quality 160K --output "%(title)s.%(ext)s"'
 
-# File System (eza/bat; escape with \ls or \cat for native)
-alias ls='eza --group-directories-first --icons'
-alias ll='eza -lh --git --icons --group-directories-first'
-alias la='eza -lah --git --icons --group-directories-first'
-alias lt='eza --tree --level=2 --icons --git-ignore'
+# File System (bat; escape with \cat for native)
 alias cat='bat --paging=never'
 alias .1="cd .."
 alias .2="cd ../.."
