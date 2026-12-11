@@ -43,6 +43,13 @@ link "${cwd}/config/gh-dash/config.yml" "$HOME/.config/gh-dash/config.yml"
 mkdir -p "$HOME/.config/herdr"
 link "${cwd}/config/herdr/config.toml" "$HOME/.config/herdr/config.toml"
 
+# Symlink VS Code config (files only; the User dir also holds caches and state)
+vscode_dir="$HOME/Library/Application Support/Code/User"
+mkdir -p "$vscode_dir"
+for f in settings.json keybindings.json mcp.json; do
+    link "${cwd}/config/vscode/$f" "$vscode_dir/$f"
+done
+
 # Symlink Neovide config
 mkdir -p "$HOME/.config/neovide"
 link "${cwd}/config/neovide/config.toml" "$HOME/.config/neovide/config.toml"

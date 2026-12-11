@@ -1,0 +1,120 @@
+{
+    "sync.gist": "6f16136783b962bb4174f365addb0694",
+    "sync.autoDownload": true,
+    "sync.forceDownload": true,
+    "editor.inlineSuggest.enabled": true,
+    "[python]": {
+        "editor.formatOnType": true
+    },
+    "workbench.iconTheme": "vscode-icons",
+    "files.autoSave": "afterDelay",
+    "extensions.ignoreRecommendations": true,
+    "workbench.editorAssociations": {
+        "*.xlsx": "default"
+    },
+    "liveServer.settings.donotShowInfoMsg": true,
+    "[json]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "workbench.colorCustomizations": {},
+    "files.exclude": {
+        "**/.venv/": true,
+        "**/node_modules/": true
+    },
+    "search.exclude": {
+        "**/.venv/": true
+    },
+    "sync.autoUpload": false,
+    "workbench.localHistory.exclude": {
+        "node_modules/": true
+    },
+    "editor.linkedEditing": true,
+    "git.autofetch": true,
+    "[dart]": {
+        "editor.formatOnSave": true,
+        "editor.formatOnType": true,
+        "editor.rulers": [
+            80
+        ],
+        "editor.selectionHighlight": false,
+        "editor.suggest.snippetsPreventQuickSuggestions": false,
+        "editor.suggestSelection": "first",
+        "editor.tabCompletion": "onlySnippets",
+        "editor.wordBasedSuggestions": "off"
+    },
+    "[javascript]": {
+        "editor.defaultFormatter": "vscode.typescript-language-features"
+    },
+    "python.defaultInterpreterPath": "/Users/arjun/workspace/test/django4_2/.venv",
+    "github.copilot.enable": {
+        "*": false,
+        "plaintext": false,
+        "markdown": true,
+        "scminput": false,
+        "yaml": false,
+        "dart": true,
+        "go": true,
+        "rust": false,
+        "java": false,
+        "python": true
+    },
+    "[html]": {
+        "editor.defaultFormatter": "vscode.html-language-features"
+    },
+    "window.restoreWindows": "preserve",
+    "interactiveWindow.restore": true,
+    "git.openRepositoryInParentFolders": "always",
+    "vsicons.dontShowNewVersionMessage": true,
+    "docwriter.progress.trackClasses": true,
+    "docwriter.progress.trackTypes": true,
+    "docwriter.style": "reST",
+    "editor.fontSize": 18,
+    "editor.fontFamily": "\"0xProto Nerd Font\", Monaco, 'Courier New', monospace",
+    "editor.renderWhitespace": "trailing",
+    "dart.lineLength": 120,
+    "editor.hideCursorInOverviewRuler": true,
+    "docwriter.custom.author": "Arjun Adhikari",
+    "explorer.confirmDelete": false,
+    "docwriter.hotkey.mac": "⌥ + .",
+    "editor.accessibilitySupport": "off",
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "github.copilot.editor.enableAutoCompletions": true,
+    "liveServer.settings.donotVerifyTags": true,
+    "dart.openDevTools": "flutter",
+    "terminal.integrated.fontSize": 14,
+    "debug.console.fontSize": 11,
+    "git.suggestSmartCommit": false,
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "gitlens.ai.model": "huggingface:mistralai/Mistral-Nemo-Instruct-2407",
+    "git.confirmSync": false,
+    "github.copilot.chat.agent.thinkingTool": true,
+    "github.copilot.chat.languageContext.inline.typescript.enabled": true,
+    "chat.mcp.discovery.enabled": {
+        "claude-desktop": true,
+        "windsurf": true,
+        "cursor-global": true,
+        "cursor-workspace": true
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "mobile-preview.deviceOptions": [
+        "iPhone 13 Pro",
+        "iPhone 15",
+        "iPhone 15 Pro Max",
+        "iPhone 12 Mini (Pro)",
+        "iPhone 14 Pro (Pro)",
+        "iPhone 11 (Pro)",
+        "iPad Pro 11 (Pro)",
+        "iPad Air (Pro)",
+        "iPad Mini (Pro)",
+        "Samsung Galaxy S23 (Pro)",
+        "Google Pixel 7 (Pro)",
+        "OnePlus 10 Pro (Pro)",
+        "Xiaomi 13 (Pro)",
+        "Samsung Galaxy Tab S8 (Pro)",
+        "Google Pixel Tablet (Pro)"
+    ],
+    "claudeCode.preferredLocation": "panel"
+}
